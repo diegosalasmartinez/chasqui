@@ -27,7 +27,7 @@ Chasqui is that. Nothing more.
 
 ## Screenshot
 
-<!-- TODO: Add screenshot -->
+![Chasqui showing a GET request with query params and a JSON response](docs/screenshot.png)
 
 ## Install
 
