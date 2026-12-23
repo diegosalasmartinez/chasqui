@@ -27,7 +27,7 @@ Chasqui is that. Nothing more.
 
 ## Screenshot
 
-<!-- TODO: Add screenshot -->
+![Chasqui showing a GET request with query params and a JSON response](docs/screenshot.png)
 
 ## Install
 
@@ -51,7 +51,7 @@ Grab the latest release from the [Releases](https://github.com/diegosalasmartine
 ### Build from source
 
 You'll need:
-- [Node.js](https://nodejs.org/) 18+
+- [Node.js](https://nodejs.org/) 20+ (22 LTS recommended)
 - [pnpm](https://pnpm.io/)
 - [Rust](https://rustup.rs/)
 
@@ -81,6 +81,12 @@ pnpm tauri dev
 # Type check
 pnpm check
 
+# Run frontend unit tests (Vitest)
+pnpm test
+
+# Run Rust integration tests
+pnpm test:rust
+
 # Build frontend only
 pnpm build
 ```
@@ -100,7 +106,12 @@ review it and hit publish.
 
 ## Testing
 
+CI runs `pnpm check`, `pnpm test`, and the Rust tests on every pull request and push to `main`, and release builds start only after all three pass.
+
 ```bash
+# Run frontend unit tests (Vitest)
+pnpm test
+
 # Run Rust integration tests (HTTP client)
 pnpm test:rust
 
@@ -135,7 +146,7 @@ PRs welcome. Keep it simple.
 
 ## License
 
-MIT
+MIT — see [LICENSE](LICENSE).
 
 ---
 
