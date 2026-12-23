@@ -81,6 +81,12 @@ pnpm tauri dev
 # Type check
 pnpm check
 
+# Run frontend unit tests (Vitest)
+pnpm test
+
+# Run Rust integration tests
+pnpm test:rust
+
 # Build frontend only
 pnpm build
 ```
@@ -100,7 +106,12 @@ review it and hit publish.
 
 ## Testing
 
+CI runs `pnpm check`, `pnpm test`, and the Rust tests on every pull request and push to `main`, and release builds start only after all three pass.
+
 ```bash
+# Run frontend unit tests (Vitest)
+pnpm test
+
 # Run Rust integration tests (HTTP client)
 pnpm test:rust
 
@@ -135,7 +146,7 @@ PRs welcome. Keep it simple.
 
 ## License
 
-MIT
+MIT — see [LICENSE](LICENSE).
 
 ---
 
