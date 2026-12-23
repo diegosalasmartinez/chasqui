@@ -51,7 +51,7 @@ Grab the latest release from the [Releases](https://github.com/diegosalasmartine
 ### Build from source
 
 You'll need:
-- [Node.js](https://nodejs.org/) 18+
+- [Node.js](https://nodejs.org/) 20+ (22 LTS recommended)
 - [pnpm](https://pnpm.io/)
 - [Rust](https://rustup.rs/)
 
